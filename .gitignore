@@ -1,0 +1,19 @@
+# Only the website, its finished pictures and the 3D scripts are shared.
+# Original design sheets, client drawings and old versions stay private.
+/*
+!/.gitignore
+!/README.md
+!/deploy.sh
+!/index.html
+!/package.json
+!/package-lock.json
+!/vercel.json
+!/blender/
+!/docs/
+!/public/
+!/src/
+blender/assets/
+blender/work/
+__pycache__/
+.DS_Store
+.env*
