@@ -1,6 +1,6 @@
 # Dhruv Interiors
 
-The website of my interior design company. It shows our projects as one building, with one project on each floor. Pick a floor, it slides out of the tower, and you look around its rooms.
+I built this website for my dad's interior design company. It shows the company's projects as one building, with one project on each floor. Pick a floor, it slides out of the tower, and you look around its rooms.
 
 **[See it live](https://dhruv-interiors.vercel.app)**
 
@@ -59,7 +59,7 @@ Add `?skip` to the address to skip the opening.
 
 ## Good to know
 
-- The room pictures are our design views, not photographs.
+- The room pictures are the company's design views, not photographs.
 - Floor 7's plan follows the home's drawing. The plans on floors 8, 9 and 10 are worked out from the design pictures, so their sizes are estimates.
 
 ## Credits
